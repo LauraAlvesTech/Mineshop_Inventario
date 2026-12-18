@@ -1,15 +1,17 @@
-# MineShop — Gerenciamento de Inventário
+# 📦 MineShop — Gerenciamento de Inventário
 
-Projeto acadêmico desenvolvido em equipe no curso de Segurança da Informação da Fatec. O sistema simula as negociações do Minecraft, com gerenciamento de inventário, compra e venda de itens e autenticação de usuários, utilizando Python e uma interface via terminal.
+Projeto acadêmico desenvolvido em equipe no curso de **Segurança da Informação** da **Fatec**. O MineShop simula as trocas do Minecraft em **Python**. Pelo terminal, o jogador pode comprar e vender itens com esmeraldas e organizar o próprio inventário.
 
-## Conceitos aplicados
+---
 
-- Programação modular, listas e dicionários;
-- Busca linear e binária, Selection Sort e Merge Sort;
-- Hashing SHA-256 e Cifra de César;
-- Manipulação de arquivos CSV e TXT, validação de entradas e tratamento de exceções.
+### 🛠️ Conceitos aplicados
 
-## Como executar
+- **Programação modular** — listas e dicionários
+- **Busca e ordenação** — busca linear e binária, Selection Sort e Merge Sort
+- **Autenticação e criptografia** — hashing SHA-256 e Cifra de César
+- **Arquivos CSV e TXT** — leitura, gravação, validação de entradas e tratamento de exceções
+
+### Como executar
 
 Abra o terminal na pasta que contém main.py e os arquivos CSV/TXT.
 
@@ -22,7 +24,8 @@ Ao iniciar, o sistema solicita um único login antes da escolha entre Villager e
 Não é necessário instalar bibliotecas externas. O módulo de autenticação mantém
 hashlib e os, que já estavam no código original do grupo.
 
-## Arquivos
+<details>
+<summary><strong>Arquivos</strong></summary>
 
 - main.py: menu principal e integração dos módulos.
 - interface.py: menus e validação dos dados digitados.
@@ -36,7 +39,10 @@ hashlib e os, que já estavam no código original do grupo.
 - disponibilidade_jogador.csv: ID e quantidade disponível para venda.
 - login.txt: arquivo local de hashes das credenciais.
 
-## Jogador
+</details>
+
+<details>
+<summary><strong>Jogador</strong></summary>
 
 1. Ver produtos da loja
 2. Comprar item com esmeraldas
@@ -54,13 +60,19 @@ A coleta é livre. Somente itens com oferta correspondente no Villager podem ser
 vendidos, pelo preço vigente da loja. A venda aumenta o estoque do Villager.
 O descarte não gera esmeraldas. A opção 7 não altera a quantidade total.
 
-## Paginação
+</details>
+
+<details>
+<summary><strong>Paginação</strong></summary>
 
 N: próxima; P: anterior; I: primeira; F: última; G: escolher página; V: voltar.
 O alterna a ordem alfabética nas listagens gerais. C permite escolher um item
 nas telas que oferecem essa opção.
 
-## Armazenamento
+</details>
+
+<details>
+<summary><strong>Armazenamento</strong></summary>
 
 Cada produto é armazenado em um dicionário cuja chave é o ID inteiro e cujo
 valor é uma lista: [nome, quantidade, preço, encantado, encantamento].
@@ -76,11 +88,24 @@ O salvamento usa open, for e write; não cria backups ou arquivos temporários.
 Em caso de erro de escrita, alguns arquivos podem ter sido atualizados.
 Execute sempre a partir da pasta do projeto.
 
-## Escopo acadêmico
+</details>
+
+<details>
+<summary><strong>Escopo acadêmico</strong></summary>
 
 Foram priorizados listas, dicionários, funções, condicionais, repetições,
 recursão, busca, ordenação, manipulação de arquivos e try/except.
 
-## Considerações de segurança
+</details>
+
+<details>
+<summary><strong>Considerações de segurança</strong></summary>
 
 A autenticação com SHA-256 e a Cifra de César foram utilizadas para fins de aprendizado. O SHA-256 isolado não é adequado para armazenar senhas, e a Cifra de César não oferece proteção criptográfica moderna. Em produção, seria necessário utilizar soluções como Argon2id para senhas e criptografia autenticada para dados sensíveis.
+
+</details>
+
+---
+
+**Desenvolvido em equipe com a participação de [Laura Alves](https://github.com/LauraAlvesTech)**  
+*Técnica em Informática | Graduanda em Segurança da Informação*
