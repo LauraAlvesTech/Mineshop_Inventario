@@ -1,6 +1,13 @@
-# Mineshop
+# MineShop — Gerenciamento de Inventário
 
-Simulação de negociações do Minecraft para o Projeto de Programação em Python.
+Projeto acadêmico desenvolvido em equipe no curso de Segurança da Informação da Fatec. O sistema simula as negociações do Minecraft, com gerenciamento de inventário, compra e venda de itens e autenticação de usuários, utilizando Python e uma interface via terminal.
+
+## Conceitos aplicados
+
+- Programação modular, listas e dicionários;
+- Busca linear e binária, Selection Sort e Merge Sort;
+- Hashing SHA-256 e Cifra de César;
+- Manipulação de arquivos CSV e TXT, validação de entradas e tratamento de exceções.
 
 ## Como executar
 
@@ -27,7 +34,7 @@ hashlib e os, que já estavam no código original do grupo.
 - inventario_jogador.csv: inventário pessoal.
 - esmeraldas.txt: saldo do jogador.
 - disponibilidade_jogador.csv: ID e quantidade disponível para venda.
-- login.txt: hashes das credenciais originais.
+- login.txt: arquivo local de hashes das credenciais.
 
 ## Jogador
 
@@ -72,8 +79,8 @@ Execute sempre a partir da pasta do projeto.
 ## Escopo acadêmico
 
 Foram priorizados listas, dicionários, funções, condicionais, repetições,
-recursão, busca, ordenação, manipulação de arquivos e try/except. A adaptação
-do campo Importado para Encantado e o campo adicional de encantamento devem
-ser confirmados com o professor. A autenticação é demonstrativa, não de produção.
-Os arquivos inventario.csv e inventario_jogador.csv usam Cifra de César.
-A coleta livre e os encantamentos sem restrições por item foram mantidos conforme solicitado.
+recursão, busca, ordenação, manipulação de arquivos e try/except.
+
+## Considerações de segurança
+
+A autenticação com SHA-256 e a Cifra de César foram utilizadas para fins de aprendizado. O SHA-256 isolado não é adequado para armazenar senhas, e a Cifra de César não oferece proteção criptográfica moderna. Em produção, seria necessário utilizar soluções como Argon2id para senhas e criptografia autenticada para dados sensíveis.
